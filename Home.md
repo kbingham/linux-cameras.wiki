@@ -7,9 +7,9 @@ gst-launch-1.0 libcamerasrc ! fpsdisplaysink video-sink=fakesink text-overlay=fa
 
 
 Linux Camera Support
-| Sensor |     |   |   |   |   |   |   |   |   |
-|------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| IMX219 | 8MP  |   |   |   |   |   |   |   |   |
-| IMX477 | 12MP |   |   |   |   |   |   |   |   |
-| IMX519 | 16MP |   |   |   |   |   |   |   |   |
+| Sensor | Resolution |     |     |     |     |     |     |     |     |
+|--------|-----------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| IMX219 | 8 MP       |     |     |     |     |     |     |     |     |
+| IMX477 | 12 MP      |     |     |     |     |     |     |     |     |
+| IMX519 | 16 MP      |     |     |     |     |     |     |     |     |
 
