@@ -1,5 +1,3 @@
-# Gstreamer with libcamera
-
 ## Measure framerate from the camara
 
 `gst-launch-1.0 libcamerasrc ! fpsdisplaysink video-sink=fakesink text-overlay=false -v`
