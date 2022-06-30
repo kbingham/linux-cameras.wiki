@@ -1,5 +1,13 @@
+# Gstreamer with libcamera
 
-Multiple streams: (Not fully tested/guaranteed)
+## Measure framerate from the camara
+
+`gst-launch-1.0 libcamerasrc ! fpsdisplaysink video-sink=fakesink text-overlay=false -v`
+
+
+
+## Multiple streams:
+ (Not fully tested/guaranteed)
 
 ```
 pi@mercury:~ $ cat multistream.sh
