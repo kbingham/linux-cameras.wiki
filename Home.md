@@ -1,12 +1,7 @@
 Welcome to the linux-cameras wiki!
 
 
-# Gstreamer with libcamera
-
-gst-launch-1.0 libcamerasrc ! fpsdisplaysink video-sink=fakesink text-overlay=false -v
-
-
-Linux Camera Support
+## I2C based Sensors supported in Linux
 
 | Sensor |Resolution| Size (mm, ") | Pixel Size | Total Pixels | Active Pixels  | Chip Size (mm) | Framerates      | Pixel rate | Features |
 |--------|---------:|:------------:|:----------:|:------------:|:--------------:|:--------------:|:---------------:|:----------:|:---:|
