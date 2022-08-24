@@ -2,6 +2,13 @@
 
 If your pipeline fails to negotiate, use gst-validate-1.0 in place of gst-launch-1.0 for more information.
 
+Then start with the basics and enable gst debug trace for warnings and errors. Prefix your launch line with GST_DEBUG=2
+and if that's not sufficient, go noisy with: GST_DEBUG="*CAPS*:5"
+
+Look for some lines saying "not compatible"
+
+"reason not-negotiated (-4)" is usually cause by two of more links that aren't compatible to each other, for cameras its most of the time pixel format related
+
 ## Measure framerate from the camara
 
 `gst-launch-1.0 libcamerasrc ! fpsdisplaysink video-sink=fakesink text-overlay=false -v`
@@ -41,8 +48,12 @@ And then with libcamerasrc
 ```
 gst-launch-1.0 -vvvv \
 	libcamerasrc camera-name="/base/soc/i2c0mux/i2c\@1/imx519\@1a" ! \
-	'video/x-raw,width=1920,height=1080,framerate=30/1,format=NV12' ! \
-	v4l2convert ! v4l2h264enc ! 'video/x-h264,level=(string)4.2,profile=baseline' ! \
+	'video/x-raw,width=1920,height=1080,framerate=30/1,format=NV12,interlace-mode=progressive' ! \
+	v4l2h264enc ! 'video/x-h264,level=(string)4.2,profile=baseline' ! \
 	rtph264pay aggregate-mode=zero-latency config-interval=-1 ! \
 	udpsink host=127.0.0.1 port=8004
 ```
+Note that currently the gstreamer element for libcamera might need explicit specification for the following properties:
+*   colorimetery
+*   framerate
+*   interlace-mode
