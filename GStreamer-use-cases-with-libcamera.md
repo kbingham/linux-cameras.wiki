@@ -1,3 +1,7 @@
+## Pipeline negotiation
+
+If your pipeline fails to negotiate, use gst-validate-1.0 in place of gst-launch-1.0 for more information.
+
 ## Measure framerate from the camara
 
 `gst-launch-1.0 libcamerasrc ! fpsdisplaysink video-sink=fakesink text-overlay=false -v`
@@ -30,5 +34,15 @@ gst-launch-1.0 -vvvv \
 	'video/x-raw,width=1920,height=1080,framerate=30/1,format=NV12' ! \
 	v4l2h264enc ! 'video/x-h264,level=(string)4.2,profile=baseline' ! \
 	rtph264pay config-interval=-1 aggregate-mode=zero-latency ! \
+	udpsink host=127.0.0.1 port=8004
+```
+
+And then with libcamerasrc
+```
+gst-launch-1.0 -vvvv \
+	libcamerasrc camera-name="/base/soc/i2c0mux/i2c\@1/imx519\@1a" ! \
+	'video/x-raw,width=1920,height=1080,framerate=30/1,format=NV12' ! \
+	v4l2convert ! v4l2h264enc ! 'video/x-h264,level=(string)4.2,profile=baseline' ! \
+	rtph264pay aggregate-mode=zero-latency config-interval=-1 ! \
 	udpsink host=127.0.0.1 port=8004
 ```
