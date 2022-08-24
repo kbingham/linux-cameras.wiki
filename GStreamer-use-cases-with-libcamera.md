@@ -19,3 +19,16 @@ gst-launch-1.0 \
 		src.src ! queue ! videoconvert ! autovideosink \
 		src.src_0 ! queue ! videoconvert ! autovideosink
 ```
+
+
+## RTP Streaming
+
+Test with videotestsrc (courtesy of Triodes on #libcamera)
+```
+gst-launch-1.0 -vvvv \
+	videotestsrc pattern=ball ! \
+	'video/x-raw,width=1920,height=1080,framerate=30/1,format=NV12' ! \
+	v4l2h264enc ! 'video/x-h264,level=(string)4.2,profile=baseline' ! \
+	rtph264pay config-interval=-1 aggregate-mode=zero-latency ! \
+	udpsink host=127.0.0.1 port=8004
+```
