@@ -57,3 +57,7 @@ Note that currently the gstreamer element for libcamera might need explicit spec
 *   colorimetery
 *   framerate
 *   interlace-mode
+
+
+For X264:
+x264enc tune=zerolatency
