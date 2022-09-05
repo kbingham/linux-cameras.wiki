@@ -1,3 +1,6 @@
+These are /my/ notes for building the Pi/IPU3 Pipewire<->libcamera demo at ELCE Dublin 2022.
+If you're reading these, then they are really raw, and require various bits of machinery and patches that aren't yet easy to document.
+
 ## Raspberry Pi:
 
 ### Install libcamera
@@ -13,3 +16,13 @@ ninja -C builddir
 sudo ninja -C builddir install
 sudo reboot
 ```
+
+
+### Build chromium (not on the RPi)
+
+Start a clean checkout of Chromium to be sure. (What's a few 'more' gigabytes anyway)
+
+(This relies upon internal scripts provided by RPi).
+`patchmake.sh --builddeps v104.0.5112.27_libcamera_1.3.patch`
+
+
