@@ -23,6 +23,15 @@ sudo reboot
 Start a clean checkout of Chromium to be sure. (What's a few 'more' gigabytes anyway)
 
 (This relies upon internal scripts provided by RPi).
+`sudo apt-get install libarchive-tools` (Needed for bsdtar) ?
+
+Hack out the google api keys for the genargs scripts
+
+* Check gn args : "rtc_use_pipewire=true rtc_link_pipewire=true" (and also use_glib=true, enable_nacl=false)
+  - is_debug=false --- Prevents building a 100GB output directory.
+
 `patchmake.sh --builddeps v104.0.5112.27_libcamera_1.3.patch`
+
+
 
 
