@@ -32,6 +32,8 @@ Hack out the google api keys for the genargs scripts
 
 `patchmake.sh --builddeps v104.0.5112.27_libcamera_1.3.patch`
 
-
+autoninja -C out/armv7-bullseye-ozone-rel chrome
+ ... wait 1.5 hours ...
+autoninja -C out/armv7-bullseye-ozone-rel "chrome/installer/linux:beta_deb"
 
 
