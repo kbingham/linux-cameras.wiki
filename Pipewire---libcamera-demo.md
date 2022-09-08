@@ -11,12 +11,13 @@ Detailed elsewhere, make sure this is done before pipewire
 
 * Build and install the latest pipewire, with a systemd service to run on boot.
 ```
-meson builddir -Dsystemd-system-service=enabled
+meson builddir -Dsystemd-system-service=enabled -Dsession-managers=wireplumber
 ninja -C builddir
 sudo ninja -C builddir install
 sudo reboot
 ```
 
+Make sure you use wireplumber!
 
 ### Build chromium (not on the RPi)
 
@@ -36,7 +37,11 @@ Hack out the google api keys for the genargs scripts
 
  ... wait 1.5 hours ...
 
+Build the deb files to send to the device:
 `autoninja -C out/armv7-bullseye-ozone-rel "chrome/installer/linux:beta_deb"`
+`autoninja -C out/arm64-bullseye-ozone-rel/ "chrome/installer/linux:beta_deb"`
+
+scp to device and install with dpkg -i
 
 
 
@@ -46,4 +51,34 @@ Hack out the google api keys for the genargs scripts
 
 `builddir/src/examples/video-play`
 
+Disable V4L2 support. It brings up unusable devices so lets simplify.
+     Disable any current pipewire socket
 
+    systemctl --user pipewire.socket disable
+
+    Enable libcamera instead of V4L2
+
+    Add subprojects/wireplumber/src/config/main.lua.d/80-libcamera.lua:
+
+    v4l2_monitor.enabled = false
+    wpctl status
+
+
+    Run pipewire uninstalled
+
+    ./pw-uninstalled.sh -b ./build
+
+    cd build
+
+    make run
+
+
+sudo apt-get install gstreamer1.0-gl
+
+    Start a camera client
+
+    gst-launch-1.0 -v pipewiresrc ! video/x-raw,colorimetry=bt709,format=NV12,width=1280,height=720,framerate=30/1 ! glimagesink
+
+    gst-launch-1.0 -v pipewiresrc ! glimagesink
+
+    gst-launch-1.0 -v pipewiresrc ! videoconvert ! ximagesink
