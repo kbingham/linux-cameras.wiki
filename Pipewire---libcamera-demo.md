@@ -39,3 +39,11 @@ Hack out the google api keys for the genargs scripts
 `autoninja -C out/armv7-bullseye-ozone-rel "chrome/installer/linux:beta_deb"`
 
 
+
+### Pipewire testing
+
+`gst-launch-1.0 pipewiresink`
+
+`builddir/src/examples/video-play`
+
+
