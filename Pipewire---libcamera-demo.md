@@ -7,6 +7,8 @@ If you're reading these, then they are really raw, and require various bits of m
 
 Detailed elsewhere, make sure this is done before pipewire
 
+* libcamera IPU3 limited to only support a single camera (Small issues on multicam support with pipewire/acquire/configure)
+
 ### Install pipewire
 
 * Build and install the latest pipewire, with a systemd service to run on boot.
