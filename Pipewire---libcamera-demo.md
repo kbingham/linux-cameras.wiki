@@ -1,6 +1,14 @@
 These are /my/ notes for building the Pi/IPU3 Pipewire<->libcamera demo at ELCE Dublin 2022.
 If you're reading these, then they are really raw, and require various bits of machinery and patches that aren't yet easy to document.
 
+Sources:
+*  Chromium
+   * github.com:libcamera-org/chromium.git
+   * Branch elce-demo
+*  WebRTC
+   * github.com:libcamera-org/libwebrtc.git
+   * Branch elce-demo
+
 ## Raspberry Pi:
 
 ### Install libcamera
