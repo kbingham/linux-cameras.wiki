@@ -82,3 +82,9 @@ sudo apt-get install gstreamer1.0-gl
     gst-launch-1.0 -v pipewiresrc ! glimagesink
 
     gst-launch-1.0 -v pipewiresrc ! videoconvert ! ximagesink
+
+
+Set up a stream running of desired configuration with gst-launch. *then* run chromium-beta, and join the video call.
+Format negotiations are all broken :-( WebRTC is calculating NV12 buffer sizes incorrectly. And format support isn't as much as it should/could be in webrtc...
+
+So much to do.
