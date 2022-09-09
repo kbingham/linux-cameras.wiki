@@ -11,7 +11,13 @@ Detailed elsewhere, make sure this is done before pipewire
 
 * Build and install the latest pipewire, with a systemd service to run on boot.
 ```
-meson builddir -Dsystemd-system-service=enabled -Dsession-managers=wireplumber
+
+    prefix                                  : /usr
+    session-managers                        : wireplumber
+    systemd                                 : enabled
+
+
+meson builddir -Dprefix=/usr -Dsystemd=enabled -Dsession-managers=wireplumber
 ninja -C builddir
 sudo ninja -C builddir install
 sudo reboot
