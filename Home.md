@@ -1,7 +1,22 @@
 Welcome to the linux-cameras wiki!
 
-
 ## I2C based Sensors supported in Linux / Supportable by libcamera
+
+```
+ov5647 : RPi Camera V1
+imx219 : RPi Camera V2
+imx477 : RPi HQ Camera
+
+ov7251 (VGA mono global shutter) Arducam
+ov9281 (1280x800 mono global shutter) Arducam, Innomaker, Vision Components
+ov2311 (1600x1300 mono global shutter. Arducam.
+imx258 (12MPix rolling shutter) Soho Enterprises
+imx378 (sibling to imx477) Soho Enterprises
+imx290/imx327/imx462 (1080p60 10 or 12bit 60fps rolling shutter). Arducam, Innomaker, Vision Components.
+imx519 (16MPix rolling shutter quad Bayer) Arducam
+Arducam64 (64MPix rolling shutter quad Bayer) Arducam
+
+```
 
 | Sensor |Resolution| Size (mm, ") | Pixel Size | Total Pixels | Active Pixels | Chip Size (mm) | Framerates      | Pixel rate | Features |
 |--------|---------:|:------------:|:----------:|:------------:|:-------------:|:--------------:|:---------------:|:----------:|:---:|
