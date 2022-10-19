@@ -16,6 +16,8 @@ imx290/imx327/imx462 (1080p60 10 or 12bit 60fps rolling shutter). Arducam, Innom
 imx519 (16MPix rolling shutter quad Bayer) Arducam
 Arducam64 (64MPix rolling shutter quad Bayer) Arducam
 
+Likely any of these : https://www.vision-components.com/wp-content/uploads/2022/04/Flyer_mipi_en_2022_april_web.pdf
+
 ```
 
 | Sensor |Resolution| Size (mm, ") | Pixel Size | Total Pixels | Active Pixels | Chip Size (mm) | Framerates      | Pixel rate | Features |
