@@ -61,3 +61,30 @@ Note that currently the gstreamer element for libcamera might need explicit spec
 
 For X264:
 x264enc tune=zerolatency
+
+
+### Tests with pipewire gstreamer pipelines:
+```
+    Robert Mader commented on a discussion: https://gitlab.freedesktop.org/pipewire/pipewire/-/merge_requests/1455#note_1697993
+    
+    All you'll need to change is the one line in `xdp-camera.py`:
+    ```
+    pipeline = Gst.parse_launch('pipewiresrc fd=%d ! videoconvert ! xvimagesink'%(fd))
+    ```
+    ->
+    ```
+    pipeline = Gst.parse_launch('pipewiresrc fd=%d ! videoconvert ! videoflip video-direction=auto ! xvimagesink'%(fd))
+    ```
+    
+    While on it you could replace it with something like:
+    ```
+    pipeline = Gst.parse_launch('pipewiresrc fd=%d ! videoconvert ! videoflip video-direction=auto ! gtksink'%(fd))
+    ```
+    or even
+    ```
+    pipeline = Gst.parse_launch('pipewiresrc fd=%d ! glupload ! glcolorconvert ! gtkglsink rotate-method=auto'%(fd))
+    ```
+    
+    `gtksink` instead of `xvimagesink` has the advantage of working on Wayland.
+
+```
