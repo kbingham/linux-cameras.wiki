@@ -15,5 +15,6 @@ $ pmbootstrap build --src=$PWD libcamera --arch armv7 ##(or arm64, or such)
 
 And then install the updates with
 ```
-$ pmboostrap sideload libcamera
+$ pmboostrap sideload --install-key libcamera
 ```
+(--install-key can be dropped after the first installation on the device)
