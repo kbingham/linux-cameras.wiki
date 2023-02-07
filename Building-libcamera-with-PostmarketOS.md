@@ -18,3 +18,5 @@ And then install the updates with
 $ pmboostrap sideload --install-key libcamera
 ```
 (--install-key can be dropped after the first installation on the device)
+
+Useful information for FairPhone2 can be found at : https://wiki.postmarketos.org/wiki/User:Z3ntu/Fairphone2-mainline#Cameras
