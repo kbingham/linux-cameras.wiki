@@ -29,3 +29,4 @@ Likely any of these : https://www.vision-components.com/wp-content/uploads/2022/
 | IMX519 | 16 MP    |              | 1.22 µm    |              |               |    |      |     |     |
 | AC:64MP| 64MP     | 9.25, 1/1.7" |            |              | 9152 x 6944   |                | 4k20 1080p60 720p120 | |
 | AR0230 | 2MP      | 6.6, 1/2.7"  | 3.0 µm     |              |  1928 x 1088  |                | 1080p60         | 148.5MPix/s    |     |
+| ov2685 | 2MP      | .., 1/5"     | 1.75 µm    | 1600 x 1200  |               |  4.454 x 4.014 | 2MP@30FPS, 720p60|    |     |
