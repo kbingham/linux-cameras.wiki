@@ -13,8 +13,8 @@ To support this we are currently making releases of the 0.0.x version scheme, lo
 In the foreseeable future, the following applies:
 
 - 0.0.z : Each release bumps the soname. API/ABI may be consistent but not necessarily stable between 
-- 0.y : Active development, but with ABI breakage detection. The 0.y version will only bump on an ABI/API breakage.
-- 1.0 : Stable API and ABI guarantees. Following semantic versioning as documented at https://semver.org/
+- 0.y.z : Active development, but with ABI breakage detection. The 0.y version will bump on an ABI/API breakage. Ongoing development will increment the .z version component.
+- 1.y.z : Stable API and ABI guarantees on the Major version number. Following semantic versioning as documented at https://semver.org/
 
 ## IPA Signatures
 
