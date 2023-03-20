@@ -20,7 +20,17 @@ In the foreseeable future, the following applies:
 
 `'Image Processing Algorithms'` are contained within `'IPA modules'` and they are loaded dynamically with dlopen at initialisation time of the libcamera library. 
 
+libcamera allows camera vendors to supply IPA modules with closed source proprietary implementations. This is seen as a compromise between the open source community and camera vendors who see the image processing algorithms as their 'secret sauce', and the value-add that ensures people buy their products. Without this compromise - open source implementations would likely be left 'unsupported'.
+
+To facilitate closed source components in an open source project, we use module signing. Modules that are open source and compiled at the same time as the build of libcamera are signed with a public/private key pair. This key is verifyied when loaded. If the signature is valid, then the module can be loaded in the same process space as libcamera and calls are made directly into the trusted IPA.
+
+If the IPA module signature is invalid, then the module is considered proprietary and untrusted. As no public review of the code can be made, it can not be considered safe to run in the same process space as libcamera. Distributions may choose to fully isolate this code in a sandbox, which will restrict access to the system or hardware to provide safety and security guarantees to their users. The module will operate through an IPC mechanism, which can be distribution or platform specific.
+
 ## Reproducibility
+
+IPA modules are signed with a public/private key pair. This means that each build will generate a unique keypair and the public key is embedded into the libcamera library. Modules signed with the private key can be validated by the public key. The private key is discarded after the build process, and not installed to the target, which ensures that only IPA modules signed at the time of building libcamera can be identified as 'trusted'.
+
+Distributions which desire a 'reproducible' build may either need to investigate providing a pre-generated keypair to the build system, or otherwise investigate and develop new methods of validating which IPA modules can be trusted to load.
 
 # Distributions
 
@@ -34,7 +44,6 @@ Debian ensure that the IPA modules are resigned after stripping with the followi
 
 ## ArchLinux
  - https://github.com/archlinux/svntogit-packages/tree/packages/libcamera/trunk 
-
 
 ## Buildroot
 
