@@ -48,3 +48,6 @@ Debian ensure that the IPA modules are resigned after stripping with the followi
 ## Buildroot
 
 ## Yocto/OpenEmbedded
+
+To use libcamera in your image, add `"IMAGE_INSTALL += libcamera"` to your recipes. 
+Components are broken into separate packages so for instance to support the gstreamer module, also add `"IMAGE_INSTALL += libcamera-gst"`
