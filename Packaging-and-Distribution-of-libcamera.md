@@ -45,6 +45,8 @@ Debian ensure that the IPA modules are resigned after stripping with the followi
 ## ArchLinux
  - https://github.com/archlinux/svntogit-packages/tree/packages/libcamera/trunk 
 
+## Conan
+
 ## Buildroot
 
 ## Yocto/OpenEmbedded
