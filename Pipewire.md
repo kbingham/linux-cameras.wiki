@@ -1,3 +1,23 @@
+# Pipewire
+
+By default libcamera may be a lower priority than V4L2 which can prevent cameras from being identified.
+
+The priorities can be changed with something like the following in /etc/wireplumber/main.lua.d/99-libcamera-config.lua:
+```
+table.insert(libcamera_monitor.rules, {
+  matches = {
+    {
+      { "node.name", "matches", "libcamera_input.*" },
+    },
+  },
+  apply_properties = {
+    ["priority.session"] = 1000,
+  },
+})
+```
+
+# Pipewire libcamera demo
+
 These are /my/ notes for building the Pi/IPU3 Pipewire<->libcamera demo at ELCE Dublin 2022.
 If you're reading these, then they are really raw, and require various bits of machinery and patches that aren't yet easy to document.
 
