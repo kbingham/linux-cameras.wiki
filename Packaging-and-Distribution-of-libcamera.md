@@ -48,6 +48,7 @@ Debian ensure that the IPA modules are resigned after stripping with the followi
 ## Conan
 
 ## Buildroot
+ - https://git.busybox.net/buildroot/tree/package/libcamera
 
 ## Yocto/OpenEmbedded
 
