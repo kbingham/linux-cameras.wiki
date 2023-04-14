@@ -6,6 +6,7 @@ Welcome to the linux-cameras wiki!
 ov5647 : RPi Camera V1
 imx219 : RPi Camera V2
 imx477 : RPi HQ Camera
+imx708 : RPi Camera V3
 
 ov7251 (VGA mono global shutter) Arducam
 ov9281 (1280x800 mono global shutter) Arducam, Innomaker, Vision Components
