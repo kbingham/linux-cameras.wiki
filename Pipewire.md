@@ -15,6 +15,28 @@ table.insert(libcamera_monitor.rules, {
   },
 })
 ```
+# Logging libcamera with Pipewire
+
+When pipewire has loaded libcamera, we need to be able to set an environment variable in pipewires environment to control the logging for libcamera.
+
+PipeWire is often a system service, started with SystemD.
+If you're using the wireplumber session manager:
+
+```
+  $ systemctl --user edit wireplumber
+```
+  then add
+```
+  [Service]
+  Environment='LIBCAMERA_LOG_LEVELS=*:0' 'LIBCAMERA_LOG_FILE=/tmp/libcamera.log'
+```
+  and save and exit then
+```
+  $ systemctl --user restart wireplumber
+```
+Adjust the LIBCAMERA_LOG_FILE location as desired. With `*:0` this will be full logging and could be very verbose.
+
+`systemctl --user status wireplumber.service` should return that it's working.
 
 # Pipewire libcamera demo
 
