@@ -54,3 +54,4 @@ Debian ensure that the IPA modules are resigned after stripping with the followi
 
 To use libcamera in your image, add `"IMAGE_INSTALL += libcamera"` to your recipes. 
 Components are broken into separate packages so for instance to support the gstreamer module, also add `"IMAGE_INSTALL += libcamera-gst"`
+ - https://github.com/openembedded/meta-openembedded/blob/kirkstone/meta-multimedia/recipes-multimedia/libcamera/libcamera.bb
