@@ -41,6 +41,7 @@ Debian ensure that the IPA modules are resigned after stripping with the followi
  - https://salsa.debian.org/multimedia-team/libcamera/-/commit/7871e6737d82e76942aaa3b6f56a2f03f28b1d91
 
 ## Fedora / Redhat
+ - https://src.fedoraproject.org/rpms/libcamera/blob/rawhide/f/libcamera.spec
 
 ## ArchLinux
  - https://github.com/archlinux/svntogit-packages/tree/packages/libcamera/trunk 
