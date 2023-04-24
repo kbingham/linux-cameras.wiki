@@ -47,6 +47,8 @@ Debian ensure that the IPA modules are resigned after stripping with the followi
  - https://github.com/archlinux/svntogit-packages/tree/packages/libcamera/trunk 
 
 ## Conan
+Resigning issue solved in one specific project (not Conan itself) with the following commit:
+ - https://gitlab.com/aivero/open-source/conan-config/-/commit/77043e1e900b32146607730515f74bdcec8a7209
 
 ## Buildroot
  - https://git.busybox.net/buildroot/tree/package/libcamera
