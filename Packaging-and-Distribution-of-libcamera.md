@@ -57,4 +57,4 @@ Resigning issue solved in one specific project (not Conan itself) with the follo
 
 To use libcamera in your image, add `"IMAGE_INSTALL += libcamera"` to your recipes. 
 Components are broken into separate packages so for instance to support the gstreamer module, also add `"IMAGE_INSTALL += libcamera-gst"`
- - https://github.com/openembedded/meta-openembedded/blob/kirkstone/meta-multimedia/recipes-multimedia/libcamera/libcamera.bb
+ - https://github.com/openembedded/meta-openembedded/tree/master-next/meta-multimedia/recipes-multimedia/libcamera
