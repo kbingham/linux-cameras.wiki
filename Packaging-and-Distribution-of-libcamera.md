@@ -8,11 +8,11 @@ Consider this a draft which can be updated until it could be added to the libcam
 libcamera is in active development, including investigations into what a 'good' API is for the implementation. We can't guarantee we have all features implemented, or designed correctly yet, and we have plans to make considerable changes to the API and ABI in our roadmap.
 
 Even so, we have been asked to provide 'releases' to support distributions and packaging teams.
-To support this we are currently making releases of the 0.0.x version scheme, loosely following semver.
+To support this we are currently making releases of the 0.y.z version scheme, loosely following semver.
 
 In the foreseeable future, the following applies:
 
-- 0.0.z : Each release bumps the soname. API/ABI may be consistent but not necessarily stable between 
+- 0.0.z : Each release bumps the soname. API/ABI may be consistent but not necessarily stable between (0.0 is now discontinued)
 - 0.y.z : Active development, but with ABI breakage detection. The 0.y version will bump on an ABI/API breakage. Ongoing development will increment the .z version component.
 - 1.y.z : Stable API and ABI guarantees on the Major version number. Following semantic versioning as documented at https://semver.org/
 
