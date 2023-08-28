@@ -44,7 +44,7 @@ Debian ensure that the IPA modules are resigned after stripping with the followi
  - https://src.fedoraproject.org/rpms/libcamera/blob/rawhide/f/libcamera.spec
 
 ## ArchLinux
- - https://github.com/archlinux/svntogit-packages/tree/packages/libcamera/trunk 
+ - https://gitlab.archlinux.org/archlinux/packaging/packages/libcamera
 
 ## Conan
 Resigning issue solved in one specific project (not Conan itself) with the following commit:
