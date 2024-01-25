@@ -5,6 +5,10 @@
  - https://github.com/raspberrypi/picamera2/
  - https://github.com/roamingthings/spyglass
    - A simple mjpeg server for Picamera2 
+ - https://github.com/octopuscinema
+
+### Using 'picameara2'
+ - https://github.com/signag/raspi-cam-srv
 
 ### Using 'libcamerify' ?
  - https://github.com/pikvm/ustreamer#raspberry-pi-camera-example
