@@ -3,6 +3,7 @@
  - https://gitlab.freedesktop.org/camera/uvc-gadget/
  - https://github.com/raspberrypi/libcamera-apps
  - https://github.com/raspberrypi/picamera2/
+ - https://github.com/piggz/harbour-shutter
  - https://github.com/roamingthings/spyglass
    - A simple mjpeg server for Picamera2
  - https://github.com/cinepi/cinepi-raw
