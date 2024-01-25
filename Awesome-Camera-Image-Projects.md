@@ -4,7 +4,8 @@
  - https://github.com/raspberrypi/libcamera-apps
  - https://github.com/raspberrypi/picamera2/
  - https://github.com/roamingthings/spyglass
-   - A simple mjpeg server for Picamera2 
+   - A simple mjpeg server for Picamera2
+ - https://github.com/cinepi/cinepi-raw
  - https://github.com/octopuscinema
 
 ### Using 'picamera2'
