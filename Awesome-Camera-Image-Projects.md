@@ -7,7 +7,7 @@
    - A simple mjpeg server for Picamera2 
  - https://github.com/octopuscinema
 
-### Using 'picameara2'
+### Using 'picamera2'
  - https://github.com/signag/raspi-cam-srv
 
 ### Using 'libcamerify' ?
