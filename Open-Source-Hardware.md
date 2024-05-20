@@ -9,3 +9,4 @@
    - https://github.com/will127534/OneInchEye
  - IMX585
    - https://github.com/will127534/StarlightEye
+   - https://github.com/will127534/imx585-v4l2-driver
