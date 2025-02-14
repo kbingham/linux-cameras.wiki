@@ -26,6 +26,21 @@ To facilitate closed source components in an open source project, we use module 
 
 If the IPA module signature is invalid, then the module is considered proprietary and untrusted. As no public review of the code can be made, it can not be considered safe to run in the same process space as libcamera. Distributions may choose to fully isolate this code in a sandbox, which will restrict access to the system or hardware to provide safety and security guarantees to their users. The module will operate through an IPC mechanism, which can be distribution or platform specific.
 
+## libexec
+
+libcamera will aim to install components into a libexec directory which are not expected to be multiarch compatible, or required for cross compilation. They are machine specific and are used for that machine to run libcamera functionality.
+
+### V4L2 Compatibility layer.
+
+The v4l2-compat.so is an LD_PRELOAD object that can be loaded before an application to catch calls to the V4L2 interfaces and indirectly wrap these calls to use the libcamera system.
+
+This allows applications which do not know about libcamera to operate on platforms with complex camera devices.
+
+
+### IPA Proxies
+
+The IPA proxy system is an implementation to run the IPA modules in separated process space. These binaries are executed by libcamera and used to connect IPC links between the IPA modules and the libcamera pipeline handlers.
+
 ## Reproducibility
 
 IPA modules are signed with a public/private key pair. This means that each build will generate a unique keypair and the public key is embedded into the libcamera library. Modules signed with the private key can be validated by the public key. The private key is discarded after the build process, and not installed to the target, which ensures that only IPA modules signed at the time of building libcamera can be identified as 'trusted'.
