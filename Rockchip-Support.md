@@ -7,3 +7,4 @@ Rock 3A      | **[RK3568](https://dl.radxa.com/rock3/docs/hw/datasheet/Rockchip%
 Rock 5       | **[RK3588](https://github.com/Hao-boyan/rk3588-TRM-and-Datasheet)** | ISP 3.0  |                    |
 
 - https://github.com/radxa/kernel/tree/linux-5.10-gen-rkr3.4/drivers/media/platform/rockchip/isp
+- https://github.com/radxa/kernel/tree/linux-6.1-stan-rkr5.1/drivers/media/platform/rockchip/isp
